@@ -2,7 +2,7 @@
 # Build it: docker build -t multiview-playground .
 # Run it:   docker run --rm -p 8080:8080 multiview-playground   (http://localhost:8080)
 
-FROM emscripten/emsdk:6.0.13 AS wasm
+FROM emscripten/emsdk:7.0.5 AS wasm
 WORKDIR /src
 COPY include include
 COPY playground playground
