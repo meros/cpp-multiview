@@ -9,7 +9,7 @@ COPY playground playground
 COPY Makefile .
 RUN make playground EMCC=em++ BUILD=/tmp/build
 
-FROM nginx:1.30-alpine
+FROM nginx:1.31-alpine
 COPY deploy/nginx.conf /etc/nginx/conf.d/default.conf
 COPY deploy/headers.conf /etc/nginx/headers.conf
 COPY --from=wasm /src/playground/web /usr/share/nginx/html
